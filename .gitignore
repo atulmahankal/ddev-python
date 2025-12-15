@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Docker
+Dockerfile.app
+docker-compose.yml

@@ -1,7 +1,10 @@
 [project]
-name = "ddev-python"
+name = "ddev-python-uv-fastapi"
 version = "0.1.0"
-description = "Add your description here"
+description = "FastAPI project with UV & DDEV"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.124.4",
+    "psycopg[binary]",
+]
